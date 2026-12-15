@@ -70,10 +70,10 @@ chmod +x phoneide-linux-amd64 && ./phoneide-linux-amd64
 
 <!-- SAMAI-CI-RELEASES-START -->
 ## 📜 All Versions
-- [SamIDE v1.2.122](https://github.com/samaidev/ide_r/releases/tag/v1.2.122) (2026-12-15)
-- [v1.2.66](https://github.com/samaidev/ide_r/releases/tag/v1.2.66) (2026-12-11)
-- [SamIDE v1.2.65](https://github.com/samaidev/ide_r/releases/tag/v1.2.65) (2026-12-11)
-- [SamIDE v1.2.64](https://github.com/samaidev/ide_r/releases/tag/v1.2.64) (2026-12-11)
+- [SamIDE v1.2.122](https://github.com/samaidev/samide_r/releases/tag/v1.2.122) (2026-12-15)
+- [v1.2.66](https://github.com/samaidev/samide_r/releases/tag/v1.2.66) (2026-12-11)
+- [SamIDE v1.2.65](https://github.com/samaidev/samide_r/releases/tag/v1.2.65) (2026-12-11)
+- [SamIDE v1.2.64](https://github.com/samaidev/samide_r/releases/tag/v1.2.64) (2026-12-11)
 <!-- SAMAI-CI-RELEASES-END -->
 
 ## 链接 / Links
